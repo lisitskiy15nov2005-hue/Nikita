@@ -1,1 +1,1 @@
-Lisitskiy Nikita
+ Nikita
